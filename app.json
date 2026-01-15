@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "Forest Dreams Chat",
+    "slug": "0d13ade142d-rn",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "forestchat",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#059669",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.forestdreams.chat",
+      "infoPlist": {
+        "NSContactsUsageDescription": "Allow access to sync your contacts",
+        "NSCameraUsageDescription": "Allow camera access to take photos",
+        "NSPhotoLibraryUsageDescription": "Allow access to share photos",
+        "NSMicrophoneUsageDescription": "Allow microphone for voice messages"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#059669"
+      },
+      "package": "com.forestdreams.chat",
+      "permissions": [
+        "READ_CONTACTS",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-contacts",
+      "expo-image-picker",
+      "expo-camera"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
